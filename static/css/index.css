@@ -375,4 +375,5 @@ footer a { color: var(--text-soft); }
   .abstract-card { padding: 28px 22px; }
   .hero { padding: 64px 0 28px; }
   .hero h1 .line1 { white-space: normal; }
+  .affil .aff { white-space: normal; }
 }
