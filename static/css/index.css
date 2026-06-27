@@ -106,10 +106,10 @@ a:hover { color: var(--accent-3); }
 .authors {
   font-size: 1.06rem;
   color: var(--text);
-  max-width: 760px;
+  max-width: 1000px;
   margin: 0 auto 14px;
 }
-.authors a { color: var(--text); font-weight: 600; }
+.authors a { color: var(--text); font-weight: 600; white-space: nowrap; }
 .authors a:hover { color: var(--accent-3); }
 .authors sup { color: var(--accent); font-weight: 600; font-size: .72em; }
 .corr { color: var(--accent-3); }
