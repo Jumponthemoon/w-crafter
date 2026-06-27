@@ -173,38 +173,13 @@
 
     <div class="method-stack">
       <div class="figure" data-reveal>
-        <img src="static/images/overview.png" alt="Framework overview">
+        <img src="static/images/architecture.png" alt="Full framework architecture">
         <div class="figcaption">
-          <b>Overview.</b> From an input video we build structured conditioning from three aspects&mdash;semantic-aware
-          appearance anchoring, physics-informed dynamic simulation, and geometry-grounded synthesis&mdash;then combine
-          them to guide a video diffusion model.
-        </div>
-      </div>
-
-      <div class="figure" data-reveal>
-        <img src="static/images/semantics.png" alt="Semantic-aware appearance anchoring">
-        <div class="figcaption">
-          <b>Semantic-aware appearance anchoring.</b> A VLM parses scene semantics and an LLM reasons about
-          weather-specific effects under user intent; the resulting instruction edits the initial frame to anchor target
-          appearance and refines the text used for video generation.
-        </div>
-      </div>
-
-      <div class="figure" data-reveal>
-        <img src="static/images/physics.png" alt="Physics-informed dynamic simulation">
-        <div class="figcaption">
-          <b>Physics-informed dynamic simulation.</b> (a) Weather particles are initialized as grid-sampled anisotropic
-          Gaussians. (b) The field evolves under gravity, wind, and turbulence, producing physically plausible motion as
-          explicit cues for synthesis.
-        </div>
-      </div>
-
-      <div class="figure" data-reveal>
-        <img src="static/images/geometry.png" alt="Geometry-grounded video synthesis">
-        <div class="figcaption">
-          <b>Geometry-grounded video synthesis.</b> (a) The particle field is aligned to the scene by estimating gravity
-          from 3D geometry. (b) Aligned particles are projected into the edited frame and each depth frame. (c)
-          Generation is conditioned on the particle-augmented inputs with scene geometry and the appearance anchor.
+          <b>Architecture.</b> From an input video, three modules build structured conditioning&mdash;<b>semantic-aware
+          appearance anchoring</b> (VLM/LLM reasoning into an appearance anchor), <b>physics-informed dynamic
+          simulation</b> (a Gaussian particle field under gravity, wind, and turbulence), and <b>geometry-grounded video
+          synthesis</b> (geometry assets, alignment, and particle projection). The resulting semantics, dynamics, and
+          geometry signals jointly steer the video diffusion model to produce the synthesized frames.
         </div>
       </div>
     </div>
