@@ -7,7 +7,7 @@ neurips/
 .claude/
 
 # video/image working backups
-static/videos/demo_prev_25s_backup.mp4
+static/videos/*_backup.mp4
 static/images/.orig_transparent_backup/
 
 # misc
