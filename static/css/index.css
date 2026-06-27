@@ -117,8 +117,18 @@ a:hover { color: var(--accent-3); }
 .affil {
   font-size: .92rem;
   color: var(--text-soft);
-  max-width: 820px;
+  max-width: 900px;
   margin: 0 auto 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 4px;
+}
+.affil .aff { white-space: nowrap; }
+.affil .aff:not(:last-child)::after {
+  content: "·";
+  margin: 0 12px;
+  color: var(--text-dim);
 }
 .affil sup { color: var(--accent); font-weight: 600; }
 .corr-note { font-size: .85rem; color: var(--text-dim); margin-bottom: 30px; }
