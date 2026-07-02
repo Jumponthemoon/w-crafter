@@ -168,19 +168,19 @@ a:hover { color: var(--accent-3); }
 }
 .btn.primary:hover { color: #0b0f1a; box-shadow: 0 14px 34px -10px rgba(47,109,240,.65); }
 .btn svg { width: 18px; height: 18px; }
-.btn.sm { padding: 9px 16px; font-size: .86rem; }
-.btn.sm svg { width: 15px; height: 15px; }
-.related-hero { margin-top: 30px; }
+.btn.sm { padding: 6px 13px; font-size: .76rem; gap: 6px; border-radius: 999px; }
+.btn.sm svg { width: 13px; height: 13px; }
+.related-hero { margin-top: 26px; }
 .related-label {
   display: block;
-  font-size: .76rem;
+  font-size: .7rem;
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
   color: var(--text-dim);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
-.related-btns { gap: 10px; }
+.related-btns { gap: 8px; }
 .btn.disabled {
   opacity: .55;
   cursor: default;
