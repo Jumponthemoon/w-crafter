@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="static/css/index.css?v=2">
+<link rel="stylesheet" href="static/css/index.css?v=3">
 </head>
 <body>
 
@@ -26,7 +26,15 @@
 <!-- ============================== HERO ============================== -->
 <header class="hero">
   <div class="container">
-    <p class="proj-name">WeatherCrafter</p>
+    <p class="proj-name">
+      <svg class="wand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15.5 4.5l4 4L8 20H4v-4L15.5 4.5z"/>
+        <path d="M14 6l4 4"/>
+        <path d="M5 3.5l.9 1.9 1.9.9-1.9.9L5 9.1l-.9-1.9-1.9-.9 1.9-.9L5 3.5z"/>
+        <path d="M19.5 13.5l.7 1.5 1.5.7-1.5.7-.7 1.5-.7-1.5-1.5-.7 1.5-.7.7-1.5z"/>
+      </svg>
+      <span>WeatherCrafter</span>
+    </p>
 
     <h1><span class="line1">Semantic-Aware, Physics-Informed, Geometry-Grounded</span><br><span class="em">Weather Video Synthesis</span></h1>
 
@@ -98,11 +106,11 @@
 <section class="teaser-wrap" style="padding-top:18px">
   <div class="container">
     <div class="figure" data-reveal>
-      <img class="teaser-strip" src="static/images/teaser_rain.gif" alt="Rain synthesized on a city street scene with increasing severity">
       <img class="teaser-strip" src="static/images/teaser_snow.gif" alt="Snow synthesized on an aerial Colosseum scene with increasing severity">
+      <img class="teaser-strip" src="static/images/teaser_rain.gif" alt="Rain synthesized on a city street scene with increasing severity">
       <div class="figcaption">
         <b>Weather synthesis examples.</b> Starting from an original input video (leftmost), our method synthesizes
-        diverse weather effects with precise, interpretable control over the <b>type</b> (rainy or snowy), <b>event</b>
+        diverse weather effects with precise, interpretable control over the <b>type</b> (snowy or rainy), <b>event</b>
         (static or dynamic), <b>duration</b>, <b>wind direction &amp; strength</b>, and overall <b>severity</b>
         (increasing left to right) &mdash; yielding diverse and realistic atmospheric appearance and particle dynamics.
       </div>
