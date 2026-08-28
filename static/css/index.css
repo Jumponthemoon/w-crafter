@@ -87,6 +87,19 @@ a:hover { color: var(--accent-3); }
   box-shadow: 0 0 10px var(--accent-3);
 }
 
+/* project name above the title */
+.proj-name {
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.05;
+  margin: 0 0 14px;
+  background: linear-gradient(115deg, var(--accent) 10%, var(--accent-3) 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .hero h1 {
   font-size: clamp(1.15rem, 2.55vw, 2.0rem);
   line-height: 1.2;
@@ -246,6 +259,7 @@ section { padding: 56px 0; }
 
 /* teaser pulled up under hero */
 .teaser-wrap { margin-top: 8px; }
+.figure .teaser-strip + .teaser-strip { border-top: 1px solid var(--border); }
 
 /* abstract */
 .abstract-card {

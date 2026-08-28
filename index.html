@@ -26,6 +26,8 @@
 <!-- ============================== HERO ============================== -->
 <header class="hero">
   <div class="container">
+    <p class="proj-name">WeatherCrafter</p>
+
     <h1><span class="line1">Semantic-Aware, Physics-Informed, Geometry-Grounded</span><br><span class="em">Weather Video Synthesis</span></h1>
 
     <p class="authors">
@@ -54,9 +56,9 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
         arXiv
       </a>
-      <a class="btn" href="https://github.com/Jumponthemoon/WeatherVideo" target="_blank" rel="noopener" title="Code coming soon">
+      <a class="btn" href="https://github.com/Jumponthemoon/WeatherCrafter" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
-        Code <span class="soon">soon</span>
+        Code
       </a>
       <a class="btn" href="#video">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
@@ -96,12 +98,13 @@
 <section class="teaser-wrap" style="padding-top:18px">
   <div class="container">
     <div class="figure" data-reveal>
-      <img src="static/images/teaser.png" alt="Weather synthesis examples across diverse scenes">
+      <img class="teaser-strip" src="static/images/teaser_rain.gif" alt="Rain synthesized on a city street scene with increasing severity">
+      <img class="teaser-strip" src="static/images/teaser_snow.gif" alt="Snow synthesized on an aerial Colosseum scene with increasing severity">
       <div class="figcaption">
-        <b>Weather synthesis examples.</b> Given an original input video, our method synthesizes diverse weather effects
-        with precise, interpretable control over the <b>type</b> (snowy or rainy), <b>event</b> (static or dynamic),
-        <b>duration</b>, <b>wind direction &amp; strength</b>, and overall <b>severity</b> &mdash; yielding diverse and
-        realistic atmospheric appearance and particle dynamics.
+        <b>Weather synthesis examples.</b> Starting from an original input video (leftmost), our method synthesizes
+        diverse weather effects with precise, interpretable control over the <b>type</b> (rainy or snowy), <b>event</b>
+        (static or dynamic), <b>duration</b>, <b>wind direction &amp; strength</b>, and overall <b>severity</b>
+        (increasing left to right) &mdash; yielding diverse and realistic atmospheric appearance and particle dynamics.
       </div>
     </div>
   </div>
